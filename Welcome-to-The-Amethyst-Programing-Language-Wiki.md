@@ -30,9 +30,19 @@ Intro
   Example:
   
   ```amethyst
-  for(i = 0; i < 10; i++) {
+  for(i = 0 i < 10 i++) {
       print(i)
   }
+foreach(item in array)
+{
+     print(item)
+}  
+
+
+loop{
+     // to exit return , break or throw Error() 
+  }
+   
   ```
 
 ### **4. Functions**
@@ -43,9 +53,43 @@ Intro
   Example:
   
   ```amethyst
-  function int Sum(a, b) {
-      return a + b
+  
+  function Hello() {
+      print("Hello, World!!!")
+    // return null by default 
   }
+Hello() // to call the function 
+  
+// function with a return type
+function int Number() 
+{
+     return 4
+}
+//function with a public identifier 
+//required to make the method visible inside a class
+pub function print(){
+
+} 
+
+//function with parameters
+function Test(a,b) // no type enforcement 
+{
+   print("{a} : {b}")  
+}
+function int Sum(int a , int b) // type enforcement
+{
+return a+b
+}
+//Anonymous functions
+
+let t = (){
+  // without any type enforcement 
+}
+
+let z = int (){
+return 2*4  // if this value is not valid will throw an error 
+}
+
   ```
 
 ### **5. Objects and Classes**
@@ -55,7 +99,7 @@ Intro
   Example:
   
   ```amethyst
-  class Vehicle {
+  class Vehicle ,Inheritance...{
       pub color = Color.rgb(0, 0, 0)
       pri model_number = 384972348
   
